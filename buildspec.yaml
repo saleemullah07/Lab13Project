@@ -3,15 +3,15 @@ version: 0.2
 phases:
   install:
     commands:
-      - echo Installing application dependencies...
+      - echo Installing application dependencies
 
   build:
     commands:
-      - echo Building the application...
-      - echo Application build completed successfully.
+      - echo Building application
+      - echo Build completed successfully
 
 artifacts:
   files:
     - index.html
-    - appspec.yaml
+    - appspec.yml
     - scripts/**/*
