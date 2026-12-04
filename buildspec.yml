@@ -14,4 +14,4 @@ artifacts:
   files:
     - index.html
     - appspec.yml
-    - scripts/**/*
+    - scripts/restart_nginx.sh
