@@ -1,10 +1,12 @@
+
 version: 0.0
 
 os: linux
 
 files:
-  - source: index.html
+  - source: /
     destination: /home/ec2-user/app
+    overwrite: true
 
 hooks:
   AfterInstall:
